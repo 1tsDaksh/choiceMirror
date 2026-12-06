@@ -4,7 +4,15 @@
 **Tagline:** See both sides of the click.  
 **Live demo:** https://choicemirror-production.up.railway.app  
 **Source:** https://github.com/1tsDaksh/choiceMirror  
-**Video:** Add the published final-video link here after editing and upload.
+**Final narrated video (2:00, unlisted, judge-accessible):** https://www.youtube.com/watch?v=w0Stdbrv4Gc
+
+## Short summary (for Devpost's elevator-pitch field)
+
+**See both sides of the click.** ChoiceMirror uses genuine Nebius AI and a policy-constrained Playwright browser to measure whether opposite digital choices—such as joining versus cancelling—demand unequal steps, with inspectable evidence for every recorded action.
+
+**Final video:** https://www.youtube.com/watch?v=w0Stdbrv4Gc
+
+**What judges will see (2 minutes):** a fictional OrbitPass subscription where Join requires **1** recorded action and Cancel **5**; two completed **genuine Nebius** runs on the original and reworded layouts; evidence-linked side-by-side results and browser screenshots. The narrated video-capture evaluation logged **16 model calls** across its two comparisons. A **separate** protected evaluation logged **17 model calls and 24 screenshots**. Both are controlled, fictional tests, not commercial-site investigations or human usability findings.
 
 ## Inspiration
 

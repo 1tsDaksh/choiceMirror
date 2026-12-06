@@ -2,9 +2,19 @@
 
 ChoiceMirror captures its real Next.js interface in a headed Chromium session using FFmpeg/X11, while the test controller runs the selected benchmark comparisons.
 
+## Final SLAY HACKS 2026 published video
+
+**[Watch the narrated 2-minute final ChoiceMirror video on YouTube](https://www.youtube.com/watch?v=w0Stdbrv4Gc)**. Published as **Unlisted** so judges can view it with the link. The video opens with the fictional OrbitPass 1-action Join versus 5-action Cancel interface, shows genuine Nebius-powered comparison runs for the original and reworded layouts, and demonstrates inspectable screenshots and recorded action differences.
+
+**Final video source:** the OrbitPass silent desktop capture [Actions run #44840770424](https://github.com/1tsDaksh/choiceMirror/actions/runs/44840770424). In this capture, the reference and variant each completed Join in 1 action and Cancel in 5 actions. The run used **16 genuine Nebius inference calls** overall (reference 2 + 6 and variant 2 + 6). The silent source was edited with narration and visuals into the separate published YouTube upload. This video capture is **not** the separate [17-call, 24-screenshot protected evaluation](CASE_STUDY_LIVE_RESULTS.md).
+
+**Scope:** Controlled fictional benchmarks only, no third-party site audits and no findings of illegal conduct.
+
+## Earlier two-scenario recorder
+
 **Verified genuine Nebius recording:** [GitHub Actions run 44538869335](https://github.com/1tsDaksh/choiceMirror/actions/runs/44538869335) — **2:18.6**, 1440 × 900, H.264, no audio stream. The recording contains a real asymmetric membership result (Join 1 action / Leave 3 actions, 6 model calls) and a balanced result (Join 1 / Leave 1, 4 model calls). Four completed AI journeys recorded **10 inference calls** overall.
 
-The final voiceover and edit points are in [DEMO_SCRIPT.md](DEMO_SCRIPT.md). The original footage is silent; its timestamped Markdown and optional SRT are guides rather than transcripts of spoken audio.
+The original footage is silent, and the older [DEMO_SCRIPT.md](DEMO_SCRIPT.md) describes that historical recording, not the final narrated OrbitPass film. The final published video's scene sequence is documented above.
 
 ## Files produced
 

@@ -2,11 +2,6 @@ name: Capture final silent OrbitPass real AI video
 
 on:
   workflow_dispatch:
-  # Single trusted-main invocation. Remove the push trigger after capture.
-  push:
-    branches: [main]
-    paths:
-      - docs/submission/ORBITPASS_VIDEO_RUN_REQUEST.md
 
 permissions:
   contents: read
