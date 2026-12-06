@@ -1,7 +1,7 @@
 # SLAY HACKS 2026 — submission checklist
 
 **Project:** ChoiceMirror · **Maintained by:** [@1tsDaksh](https://github.com/1tsDaksh)  
-**Target deadline:** **7 December 2026, 17:00 EST / 22:00 GMT**  
+**Conservative target deadline:** **7 December 2026, 17:00 EST / 22:00 GMT** (the live Devpost schedule currently shows **25 December 2026, 17:00 EST**; the written rules retain the earlier date — treat the difference as unresolved).  
 **Submission platform:** https://slayy-hacks.devpost.com/
 
 This is the repository's concise publishing checklist. Tick items only after completing them in Devpost or verifying the public link. Creating a GitHub PR or a demo URL is **not** the same as submitting to the hackathon.
@@ -24,14 +24,22 @@ This is the repository's concise publishing checklist. Tick items only after com
 - [x] Submission copy prepared: [Devpost project description](DEVPOST_DRAFT.md).
 - [x] Project screenshots available with [capture provenance](assets/PROVENANCE.md).
 - [x] Genuine AI screen recording created, validated and retained in the [successful workflow](https://github.com/1tsDaksh/choiceMirror/actions/runs/44538869335); the raw capture is silent.
-- [ ] Finish the final narrated/edit version of the video and upload to a **stable public or unlisted link** that judges can open without repository access.
-- [ ] Add the final video URL to the Devpost project and README.
+- [x] Final narrated/edit video uploaded to **Unlisted YouTube**: https://www.youtube.com/watch?v=w0Stdbrv4Gc (vidIQ reported a completed upload; video is accessible to anyone with its link).
+- [x] Final video URL added to the **README** and the **Devpost submission draft**. **Not yet confirmed in a submitted Devpost project**; upload/paste it there before claiming submission.
 - [ ] Confirm the eligibility and student status of each participant, the registered team members, and any required affiliations or disclosures.
-- [ ] Recheck the official rules and judging criteria before submitting; the event and rules pages previously displayed **different rubric and prize figures**.
+- [x] Rechecked the official event schedule, overview and rules on **6 December 2026**. The published event/rules have **conflicting submission dates, prize amounts and grading breakdowns**; submit against the earlier deadline unless the organisers explicitly clarify.
 - [ ] Complete Devpost's required project fields: problem, solution, implementation, AI technology, screenshots, GitHub source, public demo and access instructions.
-- [ ] Review published claims for accuracy: **synthetic benchmarks only**; no proof of unlawful conduct or intent; clearly identify Nebius and open-source dependencies.
+- [x] Reviewed README and Devpost draft for accuracy: **synthetic benchmarks only**; no claims of intent or unlawful conduct; genuine Nebius and open-source dependencies identified; distinguished the video's **16-call** run from the separate **17-call** evidence test.
 - [ ] Submit on Devpost and verify the **submission confirmation** and project URL.
 - [ ] Check the Devpost listing again after submission from a logged-out session.
+
+## Final video and Devpost status (6 December 2026)
+
+- **Unlisted narrated 2-minute video:** https://www.youtube.com/watch?v=w0Stdbrv4Gc — uploaded and confirmed complete by YouTube through vidIQ.
+- **README and Devpost copy:** video linked, controlled case-study proof included and limitations stated.
+- **Submission is NOT complete until** Devpost returns the entry URL and a successful submission confirmation. An unpublished draft, source repository and YouTube video are insufficient.
+- **Personal/team eligibility:** accurately confirm each registered participant's current student status, ages and names in the Devpost submission. Do not infer eligibility from the repository.
+- **Time-sensitive discrepancy:** Devpost's current schedule shows 25 December 2026, while written rules retain 7 December 2026. Earlier time is the safe operational target.
 
 ## Available evidence
 
