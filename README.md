@@ -2,13 +2,21 @@
 
 **See both sides of the click.**
 
-[**Live demo**](https://choicemirror-production.up.railway.app) · [**Example comparison**](https://choicemirror-production.up.railway.app/comparisons/cmp_b1594335d7a8207b) · [**SLAY HACKS 2026**](https://slayy-hacks.devpost.com/)
+[**Watch final demo (2 min)**](https://www.youtube.com/watch?v=w0Stdbrv4Gc) · [**Try live demo**](https://choicemirror-production.up.railway.app) · [**Example comparison**](https://choicemirror-production.up.railway.app/comparisons/cmp_b1594335d7a8207b) · [**SLAY HACKS 2026**](https://slayy-hacks.devpost.com/)
 
 ChoiceMirror is my evidence-first tool for comparing the friction on opposite sides of a digital choice: **join versus leave**, or **accept versus reject**. Instead of asking a model whether a page feels manipulative, ChoiceMirror **tests both journeys in a real browser**, counts the actions that occurred, and keeps the screenshots and trace events behind the result.
 
 I maintain this repository at [@1tsDaksh](https://github.com/1tsDaksh). The demo is live on Railway; the source, tests and validation records are available here.
 
 > **Scope:** The current product evaluates four original synthetic scenarios plus two variations of one fictional, historically informed cancellation case study—not arbitrary websites. Differences in action counts do not establish intent, illegal conduct, or accessibility compliance.
+
+## Final hackathon demo — Watch the real Nebius AI comparison
+
+**[▶ Watch ChoiceMirror: 1-click Join versus 5-click Cancel (YouTube, 2:00)](https://www.youtube.com/watch?v=w0Stdbrv4Gc)**
+
+The final narrated SLAY HACKS 2026 video shows the original **fictional OrbitPass** subscription interface, a completed genuine-Nebius comparison with **Join 1 / Cancel 5** recorded browser actions, a reworded/rearranged interface that changes the action labels, a second completed genuine-Nebius comparison with the same measured **1 / 5** asymmetry, and the supporting screenshot inspector. It is hosted as an **Unlisted YouTube video** so anyone with the link, including judges, can watch without signing in.
+
+**Recording provenance:** The video capture's two completed AI comparisons (four journeys) used **16 genuine Nebius model calls**. A **separate** protected controlled test used **17 calls and 24 PNG screenshots**; see the independently recorded [case-study evidence](docs/submission/CASE_STUDY_LIVE_RESULTS.md). These are distinct runs, not interchangeable totals. The cancellation sequence is deliberately built into the fictional benchmark, not discovered on a third-party website.
 
 ## Screenshots
 
@@ -154,4 +162,4 @@ The ratio uses `(max(actionsA, actionsB) + 1) / (min(actionsA, actionsB) + 1)`. 
 
 [Architecture](docs/Architecture.md) · [Product scope](docs/PRD.md) · [Design system](docs/Design.md) · [Engineering standards](docs/ENGINEERING.md) · [Real-model evaluation](docs/submission/LIVE_TEST_RESULTS.md) · [Validation](docs/submission/VALIDATION_REPORT.md) · [Security](docs/submission/SECURITY_REVIEW.md) · [Screenshot provenance](docs/submission/assets/PROVENANCE.md) · [Submission checklist](docs/submission/SUBMISSION_CHECKLIST.md)
 
-**SLAY HACKS 2026:** [Event](https://slayy-hacks.devpost.com/) · [Rules](https://slayy-hacks.devpost.com/rules). Submission deadline listed in the project checklist: **7 December 2026, 17:00 EST / 22:00 GMT**. Eligibility, final media link and submission confirmation must be completed through Devpost.
+**SLAY HACKS 2026:** [Event](https://slayy-hacks.devpost.com/) · [Rules](https://slayy-hacks.devpost.com/rules) · [Final YouTube video](https://www.youtube.com/watch?v=w0Stdbrv4Gc). **Submission status:** Devpost submission confirmation is required separately; a YouTube upload or GitHub commit is not a Devpost entry. **Deadline discrepancy (checked 6 December 2026):** the Devpost schedule currently displays **25 December 2026, 17:00 EST**, but the rules still state **7 December 2026**. Submit by the earlier deadline unless the organisers confirm the extension.
